@@ -1,0 +1,128 @@
+.hero {
+    display: flex;
+    justify-content: center;
+    padding: 64px 16px;
+    text-align: left;
+    background: #EBF8ED;
+}
+.hero-decor {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    max-width: 375px;
+    margin-bottom: 24px;
+}
+.hero-text-wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+}
+
+.hero-h1 {
+    font-family: "Comfortaa", sans-serif;
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 1.2;
+    letter-spacing: 0.01em;
+    color: #030a06;
+} 
+.hero-dscr {
+    font-family: "Fira Sans", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #030a06;
+}
+.hero-btn {
+    font-family: "Fira Sans", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #ffffff;
+    background-color: #030a06;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 24px;
+    cursor: pointer;
+    width: 288px;
+}
+.hero-btn:hover,
+.hero-btn:focus {
+    background-color: #030a06;
+    opacity: 0.5;
+}
+.hero-img {
+    width: 100%;
+    height: auto;
+    border-radius: 40px;
+    object-fit: cover;
+}
+
+/* TABLET */
+@media screen and (min-width: 768px){
+    .hero {
+        padding: 32px 20px 32px 32px;
+        
+    }
+    .hero-decor {
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 24px;
+        max-width: 704px;
+        margin-bottom: 20px;
+    }
+    .hero-h1 {
+        font-size: 40px;
+        max-width: 340px;
+    }
+    .hero-text-wrapper {
+        /* flex-direction: column;
+        justify-content: center; */
+        align-items: flex-start;
+    }
+    .hero-dscr {
+        font-size: 18px;
+        
+    }
+    .hero-btn {
+        width: 148px;
+        height: 50px;
+        margin-bottom: 0;
+    }
+}
+
+/* DESKTOP */
+@media screen and (min-width: 1440px){
+    .hero {
+        padding: 32px 64px 64px 64px;
+    }
+    .hero-decor {
+        max-width: 1314px;
+        gap: 32px;
+        margin-bottom: 20px;
+    }
+    .hero-text-wrapper {
+        gap: 32px;
+    }
+    .hero-h1 {
+        font-size: 56px;
+        max-width: 641px;
+        height: 201px;
+    }
+    .hero-dscr {
+        font-size: 18px;
+    }
+    .hero-btn {
+        width: 148px;
+        height: 50px;
+        margin-bottom: 0;
+    }
+    .hero-img {
+        border-radius: 70px;
+    }
+}
+
+
