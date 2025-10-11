@@ -1,0 +1,128 @@
+/* ================ASSORTMENT============== */
+
+.assortment {
+    background-color: #EBF8ED;
+    box-sizing: border-box;
+}
+
+.assortment-baggs {
+    font-weight: 700;
+    font-size: 48px;
+    text-align: center;
+    list-style: none;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 32px;
+    font-family: "Comfortaa",
+        sans-serif;
+} 
+
+
+.assortment-ul {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    row-gap: 64px;
+}
+
+.assortment-li {
+    list-style: none;
+    text-align: center;
+    width: 310px;
+    height: 557px;
+}
+
+.assortment-foto {
+    border-radius: 32px;
+    margin-bottom: 16px;
+}
+
+.button-buy {
+    border: 1px solid #030A06;
+    border-radius: 6px;
+    padding: 8px 20px;
+    width: 310px;
+    height: 40px;
+    background-color: #EBF8ED;
+}
+
+.button-buy:hover,
+:focus {
+    background-color: #77807a;
+    cursor: pointer;
+}
+
+.button-buy:active {
+    background-color: #68856c;
+}
+
+.assortment-text {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 1.6;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.assortment-price {
+    margin-bottom: 16px;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+/* =============media-768======================= */
+
+@media screen and (min-width:768px) {
+
+    .container {
+        max-width: 768px;
+    }
+
+    .assortment-baggs {
+        margin: 0 auto;
+        margin-bottom: 72px;
+    }
+
+    .assortment {
+        width: 736px;
+    }
+
+    .assortment-li {
+        width: calc((100% - 24px)/ 2);
+    }
+
+    .assortment-ul {
+        column-gap: 24px;
+        row-gap: 64px;
+        margin-bottom: 96px;
+    }
+}
+
+/* ===============media-1440=============== */
+
+@media screen and (min-width:1440px) {
+
+    .container {
+        max-width: 1440px;
+        padding: 0 15px;
+    }
+
+    .assortment {
+        width: 1440px;
+        padding: 64px;
+        height: 1396px;
+    }
+
+    .assortment-ul {
+        width: 1312px;
+        row-gap: 48px;
+    }
+
+    .assortment-li {
+        list-style: none;
+        text-align: center;
+        width: 310px;
+        height: 557px;
+    }
+}
