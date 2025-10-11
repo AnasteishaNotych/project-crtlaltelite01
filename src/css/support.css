@@ -2,12 +2,12 @@
     padding: 32px 0;
 }
 
-.container-section {
+.support-container-section {
     display: flex;
     flex-direction: column;
 }
 
-.title-support {
+.support-title {
     font-family: "Comfortaa", sans-serif;
     font-weight: 700;
     font-size: 36px;
@@ -17,7 +17,7 @@
     margin-bottom: 24px;
 }
 
-.subtitle-support {
+.support-subtitle {
     font-family: "Fira Sans", sans-serif;
     font-weight: 400;
     font-size: 18px;
@@ -26,12 +26,12 @@
     margin-bottom: 32px;
 }
 
-.form-support {
+.support-form {
     display: flex;
     flex-direction: column;
 }
 
-.labei-form {
+.support-label-form {
     font-family: "Fira Sans", sans-serif;
     font-weight: 400;
     font-size: 16px;
@@ -40,7 +40,7 @@
     margin-bottom: 8px;
 }
 
-.input-form {
+.support-input-form {
     font-family: "Fira Sans", sans-serif;
     border: 1px solid rgba(3, 10, 6, 0.15);
     background-color: rgba(3, 10, 6, 0.05);
@@ -52,7 +52,7 @@
     transition: border 0.3s, opacity 0.3s;
 }
 
-.error-message {
+.support-error-message {
     font-family: "Fira Sans", sans-serif;
     color: #d64040;
     font-weight: 400;
@@ -61,7 +61,7 @@
     display: none;
 }
 
-.input-form::placeholder {
+.support-input-form::placeholder {
     font-family: "Fira Sans", sans-serif;
     font-weight: 400;
     font-size: 16px;
@@ -71,27 +71,27 @@
 }
 
 
-.input-form:not(:placeholder-shown):invalid {
+.support-input-form:not(:placeholder-shown):invalid {
     border: 1px solid #d64040;
     color: #d64040;
 }
 
-.input-form:not(:placeholder-shown):valid {
+.support-input-form:not(:placeholder-shown):valid {
     border-color: green;
 }
 
-.input-form:not(:placeholder-shown):invalid~.error-message {
+.support-input-form:not(:placeholder-shown):invalid~.error-message {
     display: block;
 }
 
 
 
-.wrapper-input {
+.suppot-wrapper-input {
     max-width: 288px;
     margin-bottom: 24px;
 }
 
-.user-comment {
+.support-user-comment {
     font-family: "Fira Sans", sans-serif;
     max-width: 288px;
     height: 180px;
@@ -103,7 +103,7 @@
     outline: none;
 }
 
-.user-comment::placeholder {
+.support-user-comment::placeholder {
     font-family: "Fira Sans", sans-serif;
     font-weight: 400;
     font-size: 16px;
@@ -111,7 +111,7 @@
     color: rgba(3, 10, 6, 0.6);
 }
 
-.button-submit {
+.support-button-submit {
     font-family: "Fira Sans", sans-serif;
     font-weight: 400;
     font-size: 16px;
@@ -138,7 +138,7 @@ form:has(:invalid) button {
     cursor: not-allowed;
 }
 
-.button-submit:active {
+.support-button-submit:active {
     background: #113916;
     border: 1px solid #113916;
     opacity: 0.6;
@@ -146,7 +146,7 @@ form:has(:invalid) button {
 
 
 
-.container-img {
+.support-container-img {
     border-radius: 40px;
     width: 288px;
     height: 428px;
@@ -170,34 +170,34 @@ form:has(:invalid) button {
         padding: 64px 0;
     }
 
-    .title-support {
+    .support-title {
         width: 468px;
     }
 
-    .wrapper-input {
+    .suppot-wrapper-input {
         max-width: 704px;
         ;
     }
 
-    .user-comment {
+    .support-user-comment {
         max-width: 704px;
     }
 
-    .button-submit {
+    .support-button-submit {
         width: 249px;
         height: 50px;
     }
 
 
-    .button-submit:hover {
+    .support-button-submit:hover {
         opacity: 0.5;
     }
 
-    .button-submit:focus {
+    .support-button-submit:focus {
         opacity: 0.5;
     }
 
-    .container-img {
+    .support-container-img {
         width: 704px;
         height: 428px;
         background-image: url('/img/support/support-tablet.jpg');
@@ -218,45 +218,45 @@ form:has(:invalid) button {
         padding: 64px 0;
     }
 
-    .container-section {
+    .support-container-section {
         display: flex;
         flex-direction: row;
         gap: 24px;
     }
 
-    .wrapper-section {
+    .support-wrapper-section {
         display: flex;
         flex-direction: column;
     }
 
-    .title-support {
+    .support-title {
         font-size: 48px;
         width: 644px;
     }
 
-    .wrapper-input {
+    .suppot-wrapper-input {
         max-width: 644px;
         ;
     }
 
-    .user-comment {
+    .support-user-comment {
         max-width: 644px;
     }
 
-    .button-submit {
+    .support-button-submit {
         width: 198px;
         height: 50px;
     }
 
-    .button-submit:hover {
+    .support-button-submit:hover {
         opacity: 0.5;
     }
 
-    .button-submit:focus {
+    .support-button-submit:focus {
         opacity: 0.5;
     }
 
-    .container-img {
+    .support-container-img {
         width: 644px;
         height: 767px;
         background-image: url('/img/support/support-desktop.jpg');
