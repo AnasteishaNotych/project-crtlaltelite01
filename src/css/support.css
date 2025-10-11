@@ -70,15 +70,17 @@
 
 }
 
+.input-form:not(:placeholder-shown):valid {
+    border-color: green;
+}
+
 
 .input-form:not(:placeholder-shown):invalid {
     border: 1px solid #d64040;
     color: #d64040;
 }
 
-.input-form:not(:placeholder-shown):valid {
-    border-color: green;
-}
+
 
 .input-form:not(:placeholder-shown):invalid~.error-message {
     display: block;
