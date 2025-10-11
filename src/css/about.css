@@ -1,0 +1,87 @@
+.eco-about {
+    background-image: url(/src/img/about/about-mobile.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin: 0 auto;
+    padding-top: 64px;
+    padding-bottom: 64px;
+
+}
+
+.eco-subtitle {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: center;
+    margin-bottom: 12px;
+    color: #fff;
+    
+}
+
+.eco-title {
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: 0.01em;
+    text-align: center;
+    color: #fff;
+    margin-bottom: 20px;
+    
+}
+
+.eco-text {
+    font-size: 16px;
+    line-height: 1.6;
+    font-weight: 400;
+    text-align: center;
+    color: #fff;
+    
+
+}
+
+.text-span {
+    display: inline;
+}
+
+@media only screen and (min-width: 768px) {
+
+
+    .eco-about {
+        background-image: url(/src/img/about/about-tablet.jpg);
+        padding-top: 80px;
+        padding-bottom: 80px;
+    }
+
+    .eco-title {
+        margin-bottom: 24px;
+    }
+
+    .eco-text {
+        font-size: 18px;
+    }
+
+    .eco-subtitle {
+        margin-bottom: 16px;
+    }
+}
+
+
+@media only screen and (min-width: 1440px) {
+
+
+    .eco-about {
+        padding-top: 112px;
+        padding-bottom: 94px;
+        background-image: url(/src/img/about/about-desktop.jpg);
+    }
+
+    .eco-title {
+        font-size: 56px;
+    }
+
+    .text-span {
+        display: block;
+    }
+
+}
