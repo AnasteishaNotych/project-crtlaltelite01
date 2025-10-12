@@ -48,11 +48,12 @@
     padding: 12px 24px;
     width: 288px;
     display: block;
-    white-space: nowrap
+    white-space: nowrap;
+    transition: background-color 0.3s ease, opacity 0.3s ease, border 0.3s ease;
 }
 .hero-btn:hover,
 .hero-btn:focus {
-    background-color: #030a06;
+    background: #030a06;
     opacity: 0.5;
     border: 1px solid #030a06;
 }
