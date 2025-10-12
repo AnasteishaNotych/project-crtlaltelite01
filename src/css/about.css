@@ -1,5 +1,5 @@
 .eco-about {
-    background-image: url(/src/img/about/about-mobile.jpg);
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), image-set( url(/img/about/about-mobile-1x.jpg) 1x, url(/img/about/about-mobile-2x.jpg) 2x);
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
@@ -48,7 +48,7 @@
 
 
     .eco-about {
-        background-image: url(/src/img/about/about-tablet.jpg);
+        background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), image-set( url(/img/about/about-desktop-1x.jpg) 1x, url(/img/about/about-desktop-2x.jpg) 2x);
         padding-top: 80px;
         padding-bottom: 80px;
     }
@@ -73,7 +73,7 @@
     .eco-about {
         padding-top: 112px;
         padding-bottom: 94px;
-        background-image: url(/src/img/about/about-desktop.jpg);
+        background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), image-set( url(/img/about/about-desktop-1x.jpg) 1x, url(/img/about/about-desktop-2x.jpg) 2x);
     }
 
     .eco-title {
