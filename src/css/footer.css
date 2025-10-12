@@ -4,7 +4,7 @@ html{
 .footer {
   max-width: 100%;
   background-color: #75D281;
-  padding: 48px 0;
+  padding: 48px 0px 64px 0px;
 }
 
 .footer-navigation {
@@ -109,6 +109,9 @@ html{
 
 /* ================== MEDIA 768px ================== */
 @media screen and (min-width: 768px) {
+  .footer {
+    padding: 64px 0;
+  }
   .footer-navigation {
     row-gap: 32px;
     margin-bottom: 24px;
