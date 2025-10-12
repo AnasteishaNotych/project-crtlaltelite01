@@ -22,7 +22,6 @@
 .feedbacks-item {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
   gap: 12px;
 }
 
@@ -33,7 +32,6 @@
   line-height: 1.4;
   letter-spacing: 0.01em;
   color: #030a06;
-  min-height: 84px; /* щоб при display: flex; і justify-content: space-between; автори притискались до низу на планшеті та десктопі */
 }
 
 .feedbacks-author {
@@ -83,5 +81,10 @@
   }
   .feedbacks-item {
     flex-basis: calc((100% - 72px) / 4);
+    justify-content: space-between;
+  }
+
+  .feedbacks-text {
+    min-height: 84px; /* щоб при display: flex; і justify-content: space-between; автори притискались до низу на планшеті та десктопі */
   }
 }
