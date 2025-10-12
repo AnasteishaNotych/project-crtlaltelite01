@@ -83,9 +83,12 @@
         max-width: 704px;
         margin-bottom: 20px;
     }
-    .hero-h1 {
+    .hero-title {
         font-size: 40px;
         max-width: 340px;
+    }
+   .hero-dscr {
+        font-size: 18px;
     }
     .hero-text-wrapper {
         align-items: flex-start;
@@ -109,12 +112,9 @@
     .hero-text-wrapper {
         gap: 32px;
     }
-    .hero-h1 {
+    .hero-title {
         font-size: 56px;
         max-width: 641px;
-    }
-    .hero-dscr {
-        font-size: 18px;
     }
     .hero-btn {
         width: 148px;
