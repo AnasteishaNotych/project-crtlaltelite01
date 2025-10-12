@@ -1,7 +1,7 @@
 .hero {
     display: flex;
     justify-content: center;
-    padding: 64px 16px;
+    padding: 64px 0;
     text-align: left;
     background: #EBF8ED;
 }
@@ -21,7 +21,7 @@
     gap: 24px;
 }
 
-.hero-h1 {
+.hero-title {
     font-family: "Comfortaa", sans-serif;
     font-weight: 700;
     font-size: 40px;
@@ -43,25 +43,27 @@
     line-height: 1.6;
     color: #ffffff;
     background: #030a06;
-    border: none;
+    border: 1px solid #030a06;
     border-radius: 6px;
     padding: 12px 24px;
     width: 288px;
     display: block;
+    white-space: nowrap
 }
 .hero-btn:hover,
 .hero-btn:focus {
     background-color: #030a06;
     opacity: 0.5;
+    border: 1px solid #030a06;
 }
 .hero-btn:active {
     background: #113916;
     opacity: 0.6;
-    
+    border: 1px solid #113916;
 }
 
 .hero-img {
-    width: 100%;
+    max-width: 100%;
     height: auto;
     border-radius: 40px;
     object-fit: cover;
@@ -70,8 +72,8 @@
 /* TABLET */
 @media screen and (min-width: 768px){
     .hero {
-        padding: 32px 20px 32px 32px;
-        
+        padding-top: 32px;
+        padding-bottom: 64px;
     }
     .hero-decor {
         flex-direction: row;
@@ -85,14 +87,10 @@
         max-width: 340px;
     }
     .hero-text-wrapper {
-        /* flex-direction: column;
-        justify-content: center; */
         align-items: flex-start;
+        gap: 32px;
     }
-    .hero-dscr {
-        font-size: 18px;
-        
-    }
+    
     .hero-btn {
         width: 148px;
         height: 50px;
@@ -102,9 +100,6 @@
 
 /* DESKTOP */
 @media screen and (min-width: 1440px){
-    .hero {
-        padding: 32px 64px 64px 64px;
-    }
     .hero-decor {
         max-width: 1314px;
         gap: 32px;
@@ -116,7 +111,6 @@
     .hero-h1 {
         font-size: 56px;
         max-width: 641px;
-        height: 201px;
     }
     .hero-dscr {
         font-size: 18px;
@@ -125,9 +119,6 @@
         width: 148px;
         height: 50px;
         margin-bottom: 0;
-    }
-    .hero-img {
-        border-radius: 70px;
     }
 }
 
