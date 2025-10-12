@@ -63,7 +63,6 @@
   height: 288px;
   border-radius: 32px;
   overflow: hidden;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
   background: transparent;
 }
 
@@ -88,11 +87,11 @@
   .gallery-title {
     font-size: 36px;
     width: 488px;
-    margin-bottom: 32px;
+    margin-bottom: 24px;
   }
 
   .gallery-subtitle {
-    margin-bottom: 64px;
+    margin-bottom: 32px;
   }
 
   .gallery-list {
@@ -163,7 +162,6 @@
     white-space: nowrap;
     text-align: center;
     width: 768px;
-    height: 29px;
     margin-left: auto;
     margin-right: auto;
     line-height: 29px;
@@ -173,7 +171,6 @@
     font-size: 48px;
     margin-bottom: 24px;
     width: 768px;
-    height: 58px;
     margin-left: auto;
     margin-right: auto;
     text-align: center;
