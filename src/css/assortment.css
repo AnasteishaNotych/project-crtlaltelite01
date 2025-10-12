@@ -2,19 +2,20 @@
 
 .assortment {
     background-color: #EBF8ED;
-    box-sizing: border-box;
+
+    padding-top: 32px;
+    padding-bottom: 32px;
 }
 
-.assortment-baggs {
+.assortment-ware {
     font-weight: 700;
-    font-size: 48px;
+    font-size: 36px;
     text-align: center;
     list-style: none;
-    margin-left: auto;
-    margin-right: auto;
     margin-bottom: 32px;
     font-family: "Comfortaa",
         sans-serif;
+    letter-spacing: 0.01em;
 } 
 
 
@@ -22,14 +23,29 @@
     display: flex;
     gap: 16px;
     flex-wrap: wrap;
-    row-gap: 64px;
+
+    gap: 40px;
 }
 
 .assortment-li {
     list-style: none;
     text-align: center;
-    width: 310px;
-    height: 557px;
+
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+.assortment-father-elements {
+    height: 129px;
+}
+
+.assortment-tittle {
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 1.6;
 }
 
 .assortment-foto {
@@ -37,13 +53,19 @@
     margin-bottom: 16px;
 }
 
-.button-buy {
+.assortment-button-buy {
     border: 1px solid #030A06;
     border-radius: 6px;
     padding: 8px 20px;
-    width: 310px;
     height: 40px;
     background-color: #EBF8ED;
+
+    width: 100%;
+    font-weight: 400;
+    font-size: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .button-buy:hover,
@@ -60,12 +82,12 @@
     font-weight: 400;
     font-size: 14px;
     line-height: 1.6;
-    text-align: center;
+    /* text-align: center; */
     margin-bottom: 8px;
 }
 
 .assortment-price {
-    margin-bottom: 16px;
+    /* margin-bottom: 16px; */
     font-weight: 600;
     font-size: 20px;
     line-height: 1.6;
@@ -75,17 +97,15 @@
 
 @media screen and (min-width:768px) {
 
-    .container {
-        max-width: 768px;
-    }
-
-    .assortment-baggs {
-        margin: 0 auto;
-        margin-bottom: 72px;
+    .assortment-ware {
+        margin-bottom: 32px;
     }
 
     .assortment {
         width: 736px;
+
+        padding-top: 64px;
+        padding-bottom: 64px;
     }
 
     .assortment-li {
@@ -95,7 +115,6 @@
     .assortment-ul {
         column-gap: 24px;
         row-gap: 64px;
-        margin-bottom: 96px;
     }
 }
 
@@ -110,19 +129,21 @@
 
     .assortment {
         width: 1440px;
-        padding: 64px;
-        height: 1396px;
+        padding-top: 64px;
+        padding-bottom: 64px;
+    }
+
+    .assortment-ware {
+        font-size: 48px;
     }
 
     .assortment-ul {
-        width: 1312px;
-        row-gap: 48px;
+        row-gap: 64px;
     }
 
     .assortment-li {
         list-style: none;
         text-align: center;
-        width: 310px;
-        height: 557px;
+        width: calc((100% - 96px)/ 4);
     }
 }
