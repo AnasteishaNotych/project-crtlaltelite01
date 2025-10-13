@@ -5,6 +5,7 @@
 
     padding-top: 32px;
     padding-bottom: 32px;
+    margin: 0 auto;
 }
 
 .assortment-ware {
@@ -23,8 +24,8 @@
     display: flex;
     gap: 16px;
     flex-wrap: wrap;
-
-    gap: 40px;
+    column-gap: 24px;
+    row-gap: 48px;
 }
 
 .assortment-li {
@@ -68,26 +69,26 @@
     align-items: center;
 }
 
-.button-buy:hover,
-:focus {
-    background-color: #77807a;
-    cursor: pointer;
+.assortment-button-buy:hover,
+.assortment-button-buy:focus {
+    color: #fff;
+    background-color: #030A06;
+    opacity: 0.5;
 }
 
-.button-buy:active {
-    background-color: #68856c;
+.assortment-button-buy:active {
+    background-color: #113916;
+    opacity: 0.6;
 }
 
 .assortment-text {
     font-weight: 400;
     font-size: 14px;
     line-height: 1.6;
-    /* text-align: center; */
     margin-bottom: 8px;
 }
 
 .assortment-price {
-    /* margin-bottom: 16px; */
     font-weight: 600;
     font-size: 20px;
     line-height: 1.6;
@@ -124,7 +125,6 @@
 
     .container {
         max-width: 1440px;
-        padding: 0 15px;
     }
 
     .assortment {
