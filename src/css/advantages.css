@@ -69,12 +69,12 @@
         margin-bottom: 16px;
     }
     .advantages-title {
-        font-size: 36px;
         margin-bottom: 24px;
     }
     .advantages-description {
         font-size: 18px;
         line-height: 1.6;
+        margin-bottom: 32px;
     }
     .advantages-list {
         max-width: 704px;
@@ -93,7 +93,6 @@
 
     .advantages-list li:nth-child(3) {
         width: 100%;
-        margin-top: 24px;
     }
 
     .advantages-list li:nth-child(3) .advantages-list-picture {
@@ -103,7 +102,7 @@
         border-radius: 24px;
     }
     .advantages-list-picture {
-        border-radius: 24px;
+        border-radius: 32px;
         width: 340px;
         height: 201.32px;
         margin-bottom: 32px;
@@ -114,7 +113,6 @@
         object-fit: cover;
     }
     .advantages-title-item {
-        font-size: 24px;
         margin-bottom: 8px;
     }
     .advantages-description-item{
@@ -138,6 +136,7 @@
         font-size: 18px;
         line-height: 1.6;
         max-width: 768px;
+        margin-bottom: 80px;
     }
     .advantages-list {
         max-width: 1440px;
@@ -160,7 +159,6 @@
         height: 249.4px;
         object-fit: cover;
         border-radius: 32px;
-        margin-bottom: 32px;
     }
     .advantages-list li:nth-child(3) .advantages-list-picture.big {
         width: 421.3px;
