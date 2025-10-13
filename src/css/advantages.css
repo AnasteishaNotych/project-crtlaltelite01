@@ -5,7 +5,7 @@
   background-color: #EBF8ED;
 }
 .advantages-subtitle {
-    font-family: Fira Sans;
+    font-family: 'Fira Sans', sans-serif;
     font-weight: 600;
     font-style: normal;
     font-size: 16px;
@@ -16,7 +16,7 @@
     
 }
 .advantages-title {
-    font-family: Comfortaa;
+    font-family: 'Comfortaa', 'Fira Sans', sans-serif;
     font-weight: 700;
     font-size: 36px;
     line-height: 1.2;
@@ -25,7 +25,7 @@
     margin-bottom: 20px;
 }
 .advantages-description {
-    font-family: Fira Sans;
+    font-family: 'Fira Sans', sans-serif;
     font-weight: 400;
     font-size: 16px;
     line-height: 1.6;
@@ -42,7 +42,7 @@
     border-radius: 32px;
 }
 .advantages-title-item {
-    font-family: Comfortaa;
+    font-family: 'Comfortaa', 'Fira Sans', sans-serif;
     font-weight: 700;
     font-size: 24px;
     line-height: 140%;
@@ -52,7 +52,7 @@
     
 }
 .advantages-description-item {
-    font-family: Fira Sans;
+    font-family:  'Fira Sans', sans-serif;
     font-weight: 400;
     font-size: 16px;
     line-height: 1.6;
