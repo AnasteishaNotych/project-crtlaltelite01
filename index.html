@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/project-crtlaltelite01/assets/favicon-BGLJ9LXk.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>project-crtlaltelite01</title>
+    <title>EcoTote</title>
     <link
       href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@700&family=Fira+Sans:wght@400;600&display=swap"
       rel="stylesheet"
@@ -16,15 +16,16 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
- 
     <script type="module" crossorigin src="/project-crtlaltelite01/index.js"></script>
-    <link rel="stylesheet" crossorigin href="/project-crtlaltelite01/assets/index-BsyR3lw9.css">
+    <link rel="stylesheet" crossorigin href="/project-crtlaltelite01/assets/index-BNYu8O-M.css">
   </head>
   <body>
-
-       <header class="header">
+    <header class="header">
   <div class="container header-container">
-    <a class="header-logo-link" href="/src/index.html">
+    <a
+      class="header-logo-link"
+      href="https://anasteishanotych.github.io/project-crtlaltelite01/"
+    >
       <img
         class="header-icon-mobile"
         src="/project-crtlaltelite01/assets/logo-mob-CftkyJbI.svg"
@@ -288,7 +289,7 @@
           </p>
           <p class="assortment-price">$25</p>
         </div>
-        <button class="assortment-button-buy" type="button">Купити</button>
+        <a class="assortment-button-buy" href="#support">Купити</a>
       </li>
 
       <li class="assortment-li">
@@ -321,7 +322,7 @@
           </p>
           <p class="assortment-price">$25</p>
         </div>
-        <button class="assortment-button-buy" type="button">Купити</button>
+        <a class="assortment-button-buy" href="#support">Купити</a>
       </li>
 
       <li class="assortment-li">
@@ -354,7 +355,7 @@
           </p>
           <p class="assortment-price">$25</p>
         </div>
-        <button class="assortment-button-buy" type="button">Купити</button>
+        <a class="assortment-button-buy" href="#support">Купити</a>
       </li>
 
       <li class="assortment-li">
@@ -386,7 +387,7 @@
           </p>
           <p class="assortment-price">$25</p>
         </div>
-        <button class="assortment-button-buy" type="button">Купити</button>
+        <a class="assortment-button-buy" href="#support">Купити</a>
       </li>
 
       <li class="assortment-li">
@@ -416,7 +417,7 @@
           <p class="assortment-text">Стильна та практична сумка для обідів.</p>
           <p class="assortment-price">$25</p>
         </div>
-        <button class="assortment-button-buy" type="button">Купити</button>
+        <a class="assortment-button-buy" href="#support">Купити</a>
       </li>
 
       <li class="assortment-li">
@@ -448,7 +449,7 @@
           </p>
           <p class="assortment-price">$25</p>
         </div>
-        <button class="assortment-button-buy" type="button">Купити</button>
+        <a class="assortment-button-buy" href="#support">Купити</a>
       </li>
 
       <li class="assortment-li">
@@ -481,7 +482,7 @@
           </p>
           <p class="assortment-price">$25</p>
         </div>
-        <button class="assortment-button-buy" type="button">Купити</button>
+        <a class="assortment-button-buy" href="#support">Купити</a>
       </li>
 
       <li class="assortment-li">
@@ -511,7 +512,7 @@
           <p class="assortment-text">Яскрава та зручна сумка для дітей.</p>
           <p class="assortment-price">$25</p>
         </div>
-        <button class="assortment-button-buy" type="button">Купити</button>
+        <a class="assortment-button-buy" href="#support">Купити</a>
       </li>
     </ul>
   </div>
@@ -762,112 +763,153 @@
 </section>
 
       <section class="section-support" id="support">
-    <div class="container support-container-section">
-        <div class="support-wrapper-section">
-            <h2 class="support-title">Залишились питання? Зв'яжіться з нами!</h2>
-            <h3 class="support-subtitle">Ми тут, щоб допомогти!</h3>
-            <form class="support-form">
-
-                <label class="support-label-form" for="user-name">Ім'я</label>
-                <div class="suppot-wrapper-input">
-                    <input class="support-input-form" type="text" name="user-name" id="user-name" placeholder="Іван" required
-                        minlength="5" maxlength="64">
-                    <span class="support-error-message">Error</span>
-                </div>
-                <label class="support-label-form" for="user-imail">Електронна пошта</label>
-                <div class="suppot-wrapper-input">
-                    <input class="support-input-form" type="email" name="user-imail" placeholder="hello@ecotote.com" required
-                        minlength="5" maxlength="64" pattern="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$">
-                    <span class="support-error-message">Error</span>
-                </div>
-                <label class="support-label-form" for="comment-user">Повідомлення</label>
-                <textarea class="support-user-comment" name="comment" id="comment-user"
-                    placeholder="Введіть своє повідомлення..." maxlength="500"></textarea>
-                <button class="support-button-submit" type="submit">Надіслати</button>
-            </form>
+  <div class="container support-container-section">
+    <div class="support-wrapper-section">
+      <h2 class="support-title">Залишились питання? Зв'яжіться з нами!</h2>
+      <h3 class="support-subtitle">Ми тут, щоб допомогти!</h3>
+      <form class="support-form">
+        <label class="support-label-form" for="user-name">Ім'я</label>
+        <div class="suppot-wrapper-input">
+          <input
+            class="support-input-form"
+            type="text"
+            name="user-name"
+            id="user-name"
+            placeholder="Іван"
+            required
+            minlength="5"
+            maxlength="64"
+          />
+          <span class="support-error-message">Error</span>
         </div>
-        <div class="support-container-img"></div>
+        <label class="support-label-form" for="user-imail"
+          >Електронна пошта</label
+        >
+        <div class="suppot-wrapper-input">
+          <input
+            class="support-input-form"
+            type="email"
+            name="user-imail"
+            id="user-imail"
+            placeholder="hello@ecotote.com"
+            required
+            minlength="5"
+            maxlength="64"
+            pattern="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+          />
+          <span class="support-error-message">Error</span>
+        </div>
+        <label class="support-label-form" for="comment-user"
+          >Повідомлення</label
+        >
+        <textarea
+          class="support-user-comment"
+          name="comment-user"
+          id="comment-user"
+          placeholder="Введіть своє повідомлення..."
+          maxlength="500"
+        >
+        </textarea>
+        <button class="support-button-submit" type="submit">Надіслати</button>
+      </form>
     </div>
+    <div class="support-container-img"></div>
+  </div>
 </section>
 
-    
-      
     </main>
 
     <footer class="footer">
-  <section class="section-footer">
-    <div class="footer-container container">
-      <nav class="footer-navigation">
-        <a href="/src/index.html" class="footer-link-logo"
-          ><img
-            src="/project-crtlaltelite01/assets/logo-D3wwi5hE.svg"
-            width="281"
-            height="121"
-            class="footer-logo"
-        /></a>
-        <ul class="footer-nav">
-          <li class="footer-navigaiotn-item">
-            <a class="navigation-link" href="#about">Про нас</a>
+  <div class="footer-container container">
+    <nav class="footer-navigation">
+      <a
+        href="https://anasteishanotych.github.io/project-crtlaltelite01/"
+        class="footer-link-logo"
+      >
+        <img
+          alt="EcoTote - логотип"
+          src="/project-crtlaltelite01/assets/logo-D3wwi5hE.svg"
+          width="280"
+          height="121"
+          class="footer-logo"
+        />
+      </a>
+      <ul class="footer-nav">
+        <li class="footer-navigaiotn-item">
+          <a class="footer-navigation-link" href="#about">Про нас</a>
+        </li>
+        <li class="footer-navigaiotn-item">
+          <a class="footer-navigation-link" href="#advantages">Переваги</a>
+        </li>
+        <li class="footer-navigaiotn-item">
+          <a class="footer-navigation-link" href="#assortment">Асортимент</a>
+        </li>
+        <li class="footer-navigaiotn-item">
+          <a class="footer-navigation-link" href="#gallery">Галерея</a>
+        </li>
+        <li class="footer-navigaiotn-item">
+          <a class="footer-navigation-link" href="#feedbacks">Відгуки</a>
+        </li>
+        <li class="footer-navigaiotn-item">
+          <a class="footer-navigation-link" href="#support">Контакти</a>
+        </li>
+      </ul>
+      <ul class="footer-socials">
+        <li class="footer-socials-item">
+          <a
+            href="https://www.instagram.com/"
+            class="footer-socials-link"
+            target="_blank"
+          >
+            <svg width="32" height="32" class="footer-socials-logo">
+              <use href="/project-crtlaltelite01/assets/sprite-xdrXVoX-.svg#icon-instagram"></use>
+            </svg>
+          </a>
+        </li>
+        <li class="footer-socials-item">
+          <a
+            href="https://www.linkedin.com/"
+            class="footer-socials-link"
+            target="_blank"
+          >
+            <svg width="32" height="32" class="footer-socials-logo">
+              <use href="/project-crtlaltelite01/assets/sprite-xdrXVoX-.svg#icon-linkedIn"></use>
+            </svg>
+          </a>
+        </li>
+        <li class="footer-socials-item">
+          <a
+            href="https://www.youtube.com/"
+            class="footer-socials-link"
+            target="_blank"
+          >
+            <svg width="32" height="32" class="footer-socials-logo">
+              <use href="/project-crtlaltelite01/assets/sprite-xdrXVoX-.svg#icon-youtube"></use>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </nav>
+    <div class="footer-info">
+      <address class="footer-contacts">
+        <ul class="footer-contacts-list">
+          <li class="footer-contacts-item">
+            <a class="footer-contacts-link" href="tel:+380999091122"
+              >+38 (099) 909 11 22</a
+            >
           </li>
-          <li class="footer-navigaiotn-item">
-            <a class="navigation-link" href="#advantages">Переваги</a>
-          </li>
-          <li class="footer-navigaiotn-item">
-            <a class="navigation-link" href="#assortment">Асортимент</a>
-          </li>
-          <li class="footer-navigaiotn-item">
-            <a class="navigation-link" href="#gallery">Галерея</a>
-          </li>
-          <li class="footer-navigaiotn-item">
-            <a class="navigation-link" href="#feedbacks">Відгуки</a>
-          </li>
-          <li class="footer-navigaiotn-item">
-            <a class="navigation-link" href="#support">Контакти</a>
+          <li class="footer-contacts-item">
+            <a class="footer-contacts-link" href="mailto:hello@ecotote.com"
+              >hello@ecotote.com</a
+            >
           </li>
         </ul>
-        <ul class="footer-socials">
-          <li class="footer-socials-item">
-            <a href="https://www.instagram.com/" class="footer-socials-link"
-              ><svg width="32" height="32" class="footer-socials-logo">
-                <use href="/project-crtlaltelite01/assets/sprite-xdrXVoX-.svg#icon-instagram"></use></svg
-            ></a>
-          </li>
-          <li class="footer-socials-item">
-            <a href="https://www.linkedin.com/" class="footer-socials-link"
-              ><svg width="32" height="32" class="footer-socials-logo">
-                <use href="/project-crtlaltelite01/assets/sprite-xdrXVoX-.svg#icon-linkedIn"></use></svg
-            ></a>
-          </li>
-          <li class="footer-socials-item">
-            <a href="https://www.youtube.com/" class="footer-socials-link"
-              ><svg width="32" height="32" class="footer-socials-logo">
-                <use href="/project-crtlaltelite01/assets/sprite-xdrXVoX-.svg#icon-youtube"></use></svg
-            ></a>
-          </li>
-        </ul>
-      </nav>
-      <div class="footer-info">
-        <address class="footer-contacts">
-          <ul class="footer-contacts-list">
-            <li class="footer-contacts-item">
-              <a class="footer-contacts-link" href="tel:+380999091122"
-                >+38 (099) 909 11 22</a
-              >
-            </li>
-            <li class="footer-contacts-item">
-              <a class="footer-contacts-link" href="mailto:hello@ecotote.com"
-                >hello@ecotote.com</a
-              >
-            </li>
-          </ul>
-        </address>
-        <p class="footer-rights">© 2025 EcoTote. Всі права захищені.</p>
-      </div>
+      </address>
+      <p class="footer-rights">© 2025 EcoTote. Всі права захищені.</p>
     </div>
-  </section>
+  </div>
 </footer>
 
-    
 
   </body>
 </html>
