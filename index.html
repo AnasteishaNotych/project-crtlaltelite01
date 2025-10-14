@@ -5,10 +5,20 @@
     <link rel="icon" type="image/svg+xml" href="/project-crtlaltelite01/assets/favicon-BGLJ9LXk.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>EcoTote</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@700&family=Fira+Sans:wght@400;600&display=swap"
       rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@700&family=Fira+Sans:wght@400;600&display=swap"
+      media="print"
+      onload="this.media='all'"
     />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@700&family=Fira+Sans:wght@400;600&display=swap"
+      />
+    </noscript>
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
@@ -77,8 +87,14 @@
         </li>
       </ul>
     </address>
-    <button type="button" class="header-button" data-menu-open>
-      <svg class="header-burger-icon" width="32" height="32">
+    <button
+      type="button"
+      class="header-button"
+      aria-label="Відкрити меню"
+      aria-expanded="false"
+      data-menu-open
+    >
+      <svg class="header-burger-icon" width="32" height="32" aria-hidden="true">
         <use href="/project-crtlaltelite01/assets/sprite-xdrXVoX-.svg#icon-menu"></use>
       </svg>
     </button>
@@ -96,8 +112,18 @@
             height="36"
           />
         </a>
-        <button type="button" class="header-button" data-menu-close>
-          <svg class="header-close-icon" width="32" height="32">
+        <button
+          type="button"
+          class="header-button"
+          data-menu-close
+          aria-label="Закрити меню"
+        >
+          <svg
+            class="header-close-icon"
+            width="32"
+            height="32"
+            aria-hidden="true"
+          >
             <use href="/project-crtlaltelite01/assets/sprite-xdrXVoX-.svg#icon-close"></use>
           </svg>
         </button>
@@ -905,8 +931,14 @@
             href="https://www.instagram.com/"
             class="footer-socials-link"
             target="_blank"
+            aria-label="Instagram"
           >
-            <svg width="32" height="32" class="footer-socials-logo">
+            <svg
+              width="32"
+              height="32"
+              class="footer-socials-logo"
+              aria-hidden="true"
+            >
               <use href="/project-crtlaltelite01/assets/sprite-xdrXVoX-.svg#icon-instagram"></use>
             </svg>
           </a>
@@ -916,8 +948,14 @@
             href="https://www.linkedin.com/"
             class="footer-socials-link"
             target="_blank"
+            aria-label="LinkedIn"
           >
-            <svg width="32" height="32" class="footer-socials-logo">
+            <svg
+              width="32"
+              height="32"
+              class="footer-socials-logo"
+              aria-hidden="true"
+            >
               <use href="/project-crtlaltelite01/assets/sprite-xdrXVoX-.svg#icon-linkedIn"></use>
             </svg>
           </a>
@@ -927,8 +965,14 @@
             href="https://www.youtube.com/"
             class="footer-socials-link"
             target="_blank"
+            aria-label="YouTube"
           >
-            <svg width="32" height="32" class="footer-socials-logo">
+            <svg
+              width="32"
+              height="32"
+              class="footer-socials-logo"
+              aria-hidden="true"
+            >
               <use href="/project-crtlaltelite01/assets/sprite-xdrXVoX-.svg#icon-youtube"></use>
             </svg>
           </a>
